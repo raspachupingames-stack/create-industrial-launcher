@@ -1,0 +1,10 @@
+firma-local.dpapi
+*.pfx
+*.p12
+*.pem
+*.key
+*.exe
+*.dmg
+dist/
+*.part
+*.log

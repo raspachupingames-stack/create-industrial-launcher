@@ -1,0 +1,268 @@
+{
+  "files": [
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create/files/7963363",
+      "file": "create-1.21.1-6.0.10.jar",
+      "name": "Create",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "directUrl": "https://edge.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create-metallurgy/files/8128243",
+      "file": "createmetallurgy-1.0.3-1.21.1.jar",
+      "name": "Create: Metallurgy",
+      "sha1": "ece75dfa1eb907bce3ace729c0144df0b2451673",
+      "directUrl": "https://edge.forgecdn.net/files/8128/243/createmetallurgy-1.0.3-1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/reikos-economy/files/9366876",
+      "file": "reikoeconomy-1.1.0.jar",
+      "name": "Reiko's Economy",
+      "sha1": "ba186d20439791f934f629daeec5f9a916d027fd",
+      "directUrl": "https://edge.forgecdn.net/files/9366/876/reikoeconomy-1.1.0.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kubejs/files/9396059",
+      "file": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "name": "KubeJS",
+      "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8",
+      "directUrl": "https://edge.forgecdn.net/files/9396/59/kubejs-neoforge-2101.7.2-build.381.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/rhino/files/8218748",
+      "file": "rhino-2101.2.7-build.85.jar",
+      "name": "Rhino",
+      "sha1": "370598a1d2321c8a705ce539eb970375f20150c3",
+      "directUrl": "https://edge.forgecdn.net/files/8218/748/rhino-2101.2.7-build.85.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/7797302",
+      "file": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "name": "The Twilight Forest",
+      "sha1": "9cfd4154928433e2f1f6cfc3deb48c284debb580",
+      "directUrl": "https://edge.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lootr/files/8968561",
+      "file": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "name": "Lootr (Forge & NeoForge)",
+      "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
+      "directUrl": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8765184",
+      "file": "FarmersDelight-1.21.1-1.3.4.jar",
+      "name": "Farmer's Delight",
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+      "directUrl": "https://edge.forgecdn.net/files/8765/184/FarmersDelight-1.21.1-1.3.4.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jei/files/9205121",
+      "file": "jei-1.21.1-neoforge-19.64.0.455.jar",
+      "name": "Just Enough Items (JEI)",
+      "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
+      "directUrl": "https://edge.forgecdn.net/files/9205/121/jei-1.21.1-neoforge-19.64.0.455.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig/files/9048666",
+      "file": "mezz_config-1.21.1-neoforge-0.6.8-standalone.jar",
+      "name": "MezzConfig",
+      "sha1": "d99ed592d8ab7105c00444047be7d8346d694ba3",
+      "directUrl": "https://edge.forgecdn.net/files/9048/666/mezz_config-1.21.1-neoforge-0.6.8-standalone.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lithium/files/8330365",
+      "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "name": "Lithium (Fabric/NeoForge)",
+      "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+      "directUrl": "https://edge.forgecdn.net/files/8330/365/lithium-neoforge-0.15.4%2bmc1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/7524151",
+      "file": "ferritecore-7.0.3-neoforge.jar",
+      "name": "FerriteCore ((Neo)Forge)",
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+      "directUrl": "https://edge.forgecdn.net/files/7524/151/ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/modernfix/files/9309399",
+      "file": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "name": "ModernFix",
+      "sha1": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
+      "directUrl": "https://edge.forgecdn.net/files/9309/399/modernfix-neoforge-5.27.27%2bmc1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/spark/files/6225208",
+      "file": "spark-1.10.124-neoforge.jar",
+      "name": "spark",
+      "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+      "directUrl": "https://edge.forgecdn.net/files/6225/208/spark-1.10.124-neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sodium/files/6382651",
+      "file": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "name": "Sodium",
+      "sha1": "38af70fa4dc4b2aaac636e92fdba3bedd5a025e1"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast/files/9165518",
+      "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "name": "ImmediatelyFast",
+      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
+      "directUrl": "https://edge.forgecdn.net/files/9165/518/ImmediatelyFast-NeoForge-1.6.15%2b1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/7260682",
+      "file": "ftb-quests-neoforge-2101.1.19.jar",
+      "name": "FTB Quests (NeoForge)",
+      "sha1": "cfa7c09cc2fd6fecd60af9e6e3bbd49f1c7ffb1c",
+      "directUrl": "https://edge.forgecdn.net/files/7260/682/ftb-quests-neoforge-2101.1.19.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9008089",
+      "file": "ftb-library-neoforge-2101.1.37.jar",
+      "name": "FTB Library (NeoForge)",
+      "sha1": "b6e503587afcd678ec257e4abdc6362ff18c2fef",
+      "directUrl": "https://edge.forgecdn.net/files/9008/89/ftb-library-neoforge-2101.1.37.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/8724782",
+      "file": "ftb-teams-neoforge-2101.1.11.jar",
+      "name": "FTB Teams (NeoForge)",
+      "sha1": "62b65f752d0326edd13244e58d5f2aec035da4e9",
+      "directUrl": "https://edge.forgecdn.net/files/8724/782/ftb-teams-neoforge-2101.1.11.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/8492726",
+      "file": "architectury-13.0.11-neoforge.jar",
+      "name": "Architectury API",
+      "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
+      "directUrl": "https://edge.forgecdn.net/files/8492/726/architectury-13.0.11-neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/entityculling/files/9100286",
+      "file": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
+      "name": "Entity Culling Fabric/Forge",
+      "sha1": "f122f84f329793675b2625d51b77f990d7de3579"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/noisiumforked/files/7569595",
+      "file": "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
+      "name": "NoisiumForked",
+      "sha1": "420b3a234d8f83fa6b24d8dd26333b6256af7911",
+      "directUrl": "https://edge.forgecdn.net/files/7569/595/noisium-neoforge-2.7.0%2bmc1.21-1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/clumps/files/5623731",
+      "file": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "name": "Clumps",
+      "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+      "directUrl": "https://edge.forgecdn.net/files/5623/731/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/texture-packs/farcrs-re-create/files/5888651",
+      "file": "Farcr's Re-Create 1.6.zip",
+      "name": "Farcr's Re-Create",
+      "sha1": "e5e4f18a3c97f227071242d127914c51048f0a31",
+      "directUrl": "https://cdn.modrinth.com/data/7VDyaMyP/versions/KJPVyL5W/Farcr%27s%20Re-Create%201.6.zip"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge/files/8894736",
+      "file": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+      "directUrl": "https://edge.forgecdn.net/files/8894/736/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons-neoforge/files/5954804",
+      "file": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "name": "YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "sha1": "73a660c13063450e555e5e2c015ae24d606b32b4",
+      "directUrl": "https://edge.forgecdn.net/files/5954/804/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses-neoforge/files/6606621",
+      "file": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "name": "YUNG's Better Nether Fortresses (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "sha1": "4061ece2141475227646649046fc14c2da505922",
+      "directUrl": "https://edge.forgecdn.net/files/6606/621/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-bridges-neoforge/files/5812553",
+      "file": "YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+      "name": "YUNG's Bridges (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "sha1": "18099c2d54acd16bb8ab90a66f40fa16496d065e",
+      "directUrl": "https://edge.forgecdn.net/files/5812/553/YungsBridges-1.21.1-NeoForge-5.1.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise/files/7150870",
+      "file": "DungeonsArise-1.21.1-2.1.68-release.jar",
+      "name": "When Dungeons Arise - Forge!",
+      "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c",
+      "directUrl": "https://edge.forgecdn.net/files/7150/870/DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create-deco/files/7943181",
+      "file": "createdeco-2.1.3.jar",
+      "name": "Create Deco",
+      "sha1": "93d9eff58b46c6953e907d071e6be4e3ce07be38",
+      "directUrl": "https://edge.forgecdn.net/files/7943/181/createdeco-2.1.3.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/handcrafted/files/6330030",
+      "file": "handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "name": "Handcrafted",
+      "sha1": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
+      "directUrl": "https://edge.forgecdn.net/files/6330/30/handcrafted-neoforge-1.21.1-4.0.3.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib/files/5973188",
+      "file": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "name": "Resourceful Lib",
+      "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+      "directUrl": "https://edge.forgecdn.net/files/5973/188/resourcefullib-neoforge-1.21-3.0.12.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs/files/6494399",
+      "file": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+      "name": "Macaw's Roofs",
+      "sha1": "05806ff152fab56f7c1b4b215d772ea73611283d",
+      "directUrl": "https://edge.forgecdn.net/files/6494/399/mcw-roofs-2.3.2-mc1.21.1neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows/files/7317672",
+      "file": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+      "name": "Macaw's Windows",
+      "sha1": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+      "directUrl": "https://edge.forgecdn.net/files/7317/672/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps/files/7304075",
+      "file": "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+      "name": "Macaw's Lights and Lamps",
+      "sha1": "13c1107caf26b2c60d8626b3658b26cc7f634b38",
+      "directUrl": "https://edge.forgecdn.net/files/7304/75/mcw-lights-1.1.5-mc1.21.1neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/peruvians-delight/files/7854470",
+      "file": "peruviansdelight-1.21.1-1.4.0.jar",
+      "name": "Peruvian's Delight",
+      "sha1": "983eb3648502858f7c7942140e04c965322d36c4",
+      "directUrl": "https://edge.forgecdn.net/files/7854/470/peruviansdelight-1.21.1-1.4.0.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/slice-and-dice/files/8929365",
+      "file": "sliceanddice-4.3.4-neoforge.jar",
+      "name": "Create Slice & Dice",
+      "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
+      "directUrl": "https://edge.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge/files/8335665",
+      "file": "kotlinforforge-5.12.0-all.jar",
+      "name": "Kotlin for Forge",
+      "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
+      "directUrl": "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar"
+    }
+  ]
+}

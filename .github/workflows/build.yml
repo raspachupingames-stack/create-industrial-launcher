@@ -1,0 +1,23 @@
+name: Comprobar launchers
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Compilar ambos launchers
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path dist | Out-Null
+          ./Construir-Launchers.ps1 -Destination ./dist
+      - name: Comprobar sintaxis del launcher de macOS
+        run: node --check mac/launcher.mjs
