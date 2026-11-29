@@ -5,6 +5,7 @@ import { execFileSync, spawn } from 'node:child_process';
 import { homedir } from 'node:os';
 import { basename, delimiter, dirname, join, resolve, sep } from 'node:path';
 import { createServer } from 'node:http';
+import { gunzipSync } from 'node:zlib';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -175,8 +176,8 @@ async function installMods(profile, files, extraFolder, reuseInstalled = false) 
     const destination = componentPath(profile, file);
     const sources = reuseInstalled ? [dirname(componentPath(game, file)), ...folders] : folders;
     if (await digestFile(destination, file.sha1)) continue;
-    if (Buffer.isBuffer(file.authMenuBytes)) {
-      await writeAtomic(destination, file.authMenuBytes);
+    if (Buffer.isBuffer(file.embeddedBytes)) {
+      await writeAtomic(destination, file.embeddedBytes);
       continue;
     }
     if (await importLocal(file, destination, sources)) continue;
@@ -218,7 +219,11 @@ async function parseUpdate(envelope) {
     e: Buffer.from(publicKey.exponent, 'base64').toString('base64url'),
   } });
   if (!verify('sha256', bytes, key, Buffer.from(wrapper.signature, 'base64'))) throw new Error('La firma de la actualización no es válida.');
-  const update = JSON.parse(bytes.toString('utf8'));
+  if (wrapper.encoding !== undefined && wrapper.encoding !== 'gzip') {
+    throw new Error('La codificación de la actualización no es válida.');
+  }
+  const decoded = wrapper.encoding === 'gzip' ? gunzipSync(bytes, { maxOutputLength: 8 * 1024 * 1024 }) : bytes;
+  const update = JSON.parse(decoded.toString('utf8'));
   if (update.protocol !== 1 || !Number.isSafeInteger(update.revision) || update.revision < 1 ||
       update.minecraft !== minecraft || update.loader !== neoforge || !/^\d+\.\d+\.\d+$/.test(update.version)) {
     throw new Error('La actualización requiere una versión distinta del launcher.');
@@ -260,11 +265,23 @@ async function parseUpdate(envelope) {
     const { file, sha1: digest, content } = update.authMenu;
     const bytes = Buffer.from(content, 'base64');
     if (!/^create-industrial-auth-menu-\d+\.\d+\.\d+\.jar$/.test(file) ||
-        names.has(file) || !bytes.length || bytes.length > 128 * 1024 ||
+        names.has(file.toLowerCase()) || !bytes.length || bytes.length > 128 * 1024 ||
         createHash('sha1').update(bytes).digest('hex') !== digest) {
       throw new Error('El menú de acceso de la actualización no es válido.');
     }
-    update.files.push({ file, name: 'Menú de acceso', sha1: digest, authMenuBytes: bytes });
+    names.add(file.toLowerCase());
+    update.files.push({ file, name: 'Menú de acceso', sha1: digest, embeddedBytes: bytes });
+  }
+  if (Object.hasOwn(update, 'bundledMod')) {
+    const { file, name, sha1: digest, content } = update.bundledMod;
+    const bytes = Buffer.from(content, 'base64');
+    if (!/^[a-zA-Z0-9][a-zA-Z0-9._+-]*\.jar$/.test(file) ||
+        names.has(file.toLowerCase()) || !bytes.length || bytes.length > 2 * 1024 * 1024 ||
+        createHash('sha1').update(bytes).digest('hex') !== digest) {
+      throw new Error('El mod incluido en el catálogo no es válido.');
+    }
+    names.add(file.toLowerCase());
+    update.files.push({ file, name, sha1: digest, embeddedBytes: bytes });
   }
   if (![...names].some((name) => name.endsWith('.jar')) || !Object.keys(update.config).length) throw new Error('La actualización está incompleta.');
   const paths = new Set();
@@ -751,4 +768,3 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     process.exitCode = 1;
   });
 }
-

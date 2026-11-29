@@ -10,6 +10,8 @@ param(
     [string]$LauncherWindows,
     [string]$LauncherMac,
     [string]$AuthMenu,
+    [string]$BundledMod,
+    [switch]$CompressPayload,
     [string]$TexturePacks,
     [string]$ShaderPacks,
     [switch]$CatalogOnly,
@@ -112,6 +114,19 @@ try {
         }
         $release[$set.key] = $entries
     }
+    if ($BundledMod) {
+        $mod = Get-Item -LiteralPath $BundledMod
+        if ($mod.Name -cnotmatch '^[a-zA-Z0-9][a-zA-Z0-9._+-]*\.jar$' -or
+            $mod.Length -le 0 -or $mod.Length -gt 2MB -or !$names.Add($mod.Name)) {
+            throw 'El mod incluido en el catálogo no es válido.'
+        }
+        $release.bundledMod = @{
+            file = $mod.Name
+            name = $mod.BaseName
+            sha1 = (Get-FileHash -LiteralPath $mod.FullName -Algorithm SHA1).Hash.ToLowerInvariant()
+            content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($mod.FullName))
+        }
+    }
     $previous = $null
     if (Test-Path -LiteralPath $PriorManifest) {
         $existing = Get-Content -Raw -LiteralPath $PriorManifest | ConvertFrom-Json
@@ -120,6 +135,19 @@ try {
                 [Security.Cryptography.HashAlgorithmName]::SHA256, [Security.Cryptography.RSASignaturePadding]::Pkcs1)) {
             throw 'La publicación anterior no tiene una firma válida.'
         }
+        if ($existing.encoding -eq 'gzip') {
+            $input = [IO.MemoryStream]::new($existingBytes)
+            $gzip = [IO.Compression.GZipStream]::new($input, [IO.Compression.CompressionMode]::Decompress)
+            $decoded = [IO.MemoryStream]::new()
+            try {
+                $buffer = [byte[]]::new(16384)
+                while (($read = $gzip.Read($buffer, 0, $buffer.Length)) -gt 0) {
+                    if ($decoded.Length + $read -gt 8MB) { throw 'La publicación anterior supera 8 MiB descomprimida.' }
+                    $decoded.Write($buffer, 0, $read)
+                }
+                $existingBytes = $decoded.ToArray()
+            } finally { $gzip.Dispose(); $input.Dispose(); $decoded.Dispose() }
+        } elseif ($existing.encoding) { throw 'Codificación anterior desconocida.' }
         $previous = $utf8.GetString($existingBytes) | ConvertFrom-Json
         if ($Revision -lt $previous.revision) { throw 'La revisión del modpack no puede retroceder.' }
     }
@@ -161,9 +189,18 @@ try {
     }
     $payload = $release | ConvertTo-Json -Depth 12 -Compress
     $bytes = $utf8.GetBytes($payload)
+    if ($bytes.Length -gt 8MB) { throw 'El contenido de la actualización supera 8 MiB.' }
+    if ($CompressPayload) {
+        $encoded = [IO.MemoryStream]::new()
+        $gzip = [IO.Compression.GZipStream]::new($encoded, [IO.Compression.CompressionLevel]::Optimal, $true)
+        try { $gzip.Write($bytes, 0, $bytes.Length) } finally { $gzip.Dispose() }
+        $bytes = $encoded.ToArray()
+        $encoded.Dispose()
+    }
     $signature = $rsa.SignData($bytes, [Security.Cryptography.HashAlgorithmName]::SHA256, [Security.Cryptography.RSASignaturePadding]::Pkcs1)
-    $envelope = @{ payload = [Convert]::ToBase64String($bytes); signature = [Convert]::ToBase64String($signature) } |
-        ConvertTo-Json -Compress
+    $wrapper = @{ payload = [Convert]::ToBase64String($bytes); signature = [Convert]::ToBase64String($signature) }
+    if ($CompressPayload) { $wrapper.encoding = 'gzip' }
+    $envelope = $wrapper | ConvertTo-Json -Compress
     if ($utf8.GetByteCount($envelope) -gt 2097152) { throw 'La actualización pesa más de 2 MiB.' }
     [IO.File]::WriteAllText([IO.Path]::GetFullPath($Output), $envelope, $utf8)
     Write-Output ([IO.Path]::GetFullPath($Output))

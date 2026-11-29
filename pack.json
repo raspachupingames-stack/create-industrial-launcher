@@ -72,128 +72,258 @@
       "projectID": 361579
     },
     {
-      "fileID": 6382651,
-      "required": true,
-      "projectID": 394468
-    },
-    {
       "fileID": 9165518,
       "required": true,
       "projectID": 686911
     },
     {
       "fileID": 7260682,
-      "projectID": 289412,
-      "required": true
+      "required": true,
+      "projectID": 289412
     },
     {
       "fileID": 9008089,
-      "projectID": 404465,
-      "required": true
+      "required": true,
+      "projectID": 404465
     },
     {
       "fileID": 8724782,
-      "projectID": 404468,
-      "required": true
+      "required": true,
+      "projectID": 404468
     },
     {
       "fileID": 8492726,
-      "projectID": 419699,
-      "required": true
+      "required": true,
+      "projectID": 419699
     },
     {
       "fileID": 9100286,
-      "projectID": 448233,
-      "required": true
+      "required": true,
+      "projectID": 448233
     },
     {
       "fileID": 7569595,
-      "projectID": 1357563,
-      "required": true
+      "required": true,
+      "projectID": 1357563
     },
     {
       "fileID": 5623731,
-      "projectID": 256717,
-      "required": true
+      "required": true,
+      "projectID": 256717
     },
     {
       "fileID": 5888651,
-      "projectID": 646979,
-      "required": true
+      "required": true,
+      "projectID": 646979
     },
     {
       "fileID": 8894736,
-      "projectID": 1015100,
-      "required": true
+      "required": true,
+      "projectID": 1015100
     },
     {
       "fileID": 5954804,
-      "projectID": 1015112,
-      "required": true
+      "required": true,
+      "projectID": 1015112
     },
     {
       "fileID": 6606621,
-      "projectID": 1015118,
-      "required": true
+      "required": true,
+      "projectID": 1015118
     },
     {
       "fileID": 5812553,
-      "projectID": 1015149,
-      "required": true
+      "required": true,
+      "projectID": 1015149
     },
     {
       "fileID": 7150870,
-      "projectID": 442508,
-      "required": true
+      "required": true,
+      "projectID": 442508
     },
     {
-      "projectID": 509285,
+      "fileID": 7943181,
       "required": true,
-      "fileID": 7943181
+      "projectID": 509285
     },
     {
-      "projectID": 538214,
+      "fileID": 6330030,
       "required": true,
-      "fileID": 6330030
+      "projectID": 538214
     },
     {
-      "projectID": 570073,
+      "fileID": 5973188,
       "required": true,
-      "fileID": 5973188
+      "projectID": 570073
     },
     {
-      "projectID": 352039,
+      "fileID": 6494399,
       "required": true,
-      "fileID": 6494399
+      "projectID": 352039
     },
     {
-      "projectID": 363569,
+      "fileID": 7317672,
       "required": true,
-      "fileID": 7317672
+      "projectID": 363569
     },
     {
-      "projectID": 502372,
+      "fileID": 7304075,
       "required": true,
-      "fileID": 7304075
+      "projectID": 502372
     },
     {
-      "projectID": 1325695,
+      "fileID": 7854470,
       "required": true,
-      "fileID": 7854470
+      "projectID": 1325695
     },
     {
-      "projectID": 659674,
+      "fileID": 8929365,
       "required": true,
-      "fileID": 8929365
+      "projectID": 659674
     },
     {
-      "projectID": 351264,
+      "fileID": 8335665,
       "required": true,
-      "fileID": 8335665
+      "projectID": 351264
+    },
+    {
+      "fileID": 8923668,
+      "required": true,
+      "projectID": 32274
+    },
+    {
+      "fileID": 7546938,
+      "required": true,
+      "projectID": 335493
+    },
+    {
+      "fileID": 9498307,
+      "required": true,
+      "projectID": 1091339
+    },
+    {
+      "fileID": 5729127,
+      "required": true,
+      "projectID": 348521
+    },
+    {
+      "fileID": 8448640,
+      "required": true,
+      "projectID": 941573
+    },
+    {
+      "fileID": 6483943,
+      "required": true,
+      "projectID": 955605
+    },
+    {
+      "fileID": 9748637,
+      "required": true,
+      "projectID": 388172
+    },
+    {
+      "fileID": 8845518,
+      "required": true,
+      "projectID": 1474436
+    },
+    {
+      "fileID": 9370056,
+      "required": true,
+      "projectID": 1713527
+    },
+    {
+      "fileID": 7792075,
+      "required": true,
+      "projectID": 1492139
+    },
+    {
+      "fileID": 8368415,
+      "required": true,
+      "projectID": 1412710
+    },
+    {
+      "fileID": 9280587,
+      "required": true,
+      "projectID": 627986
+    },
+    {
+      "fileID": 8330041,
+      "required": true,
+      "projectID": 574913
+    },
+    {
+      "fileID": 9711672,
+      "required": true,
+      "projectID": 676721
+    },
+    {
+      "fileID": 9043865,
+      "required": true,
+      "projectID": 1312371
+    },
+    {
+      "fileID": 8188476,
+      "required": true,
+      "projectID": 439890
+    },
+    {
+      "fileID": 8777573,
+      "required": true,
+      "projectID": 947914
+    },
+    {
+      "fileID": 9051953,
+      "required": true,
+      "projectID": 1386823
+    },
+    {
+      "fileID": 8756580,
+      "required": true,
+      "projectID": 394468
+    },
+    {
+      "fileID": 8242804,
+      "required": true,
+      "projectID": 455508
+    },
+    {
+      "fileID": 6788725,
+      "required": true,
+      "projectID": 415438
+    },
+    {
+      "fileID": 5872111,
+      "required": true,
+      "projectID": 885449
+    },
+    {
+      "fileID": 8996449,
+      "required": true,
+      "projectID": 892827
+    },
+    {
+      "fileID": 7730942,
+      "required": true,
+      "projectID": 306770
+    },
+    {
+      "fileID": 7428884,
+      "required": true,
+      "projectID": 324717
+    },
+    {
+      "fileID": 9083940,
+      "required": true,
+      "projectID": 422301
+    },
+    {
+      "fileID": 9893448,
+      "required": true,
+      "projectID": 618298
     }
   ],
   "author": "Didan",
-  "version": "0.4.0",
+  "version": "0.8.0",
   "name": "Create Industrial - Misiones y exploracion",
   "minecraft": {
     "modLoaders": [

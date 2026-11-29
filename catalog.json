@@ -99,12 +99,6 @@
       "directUrl": "https://edge.forgecdn.net/files/6225/208/spark-1.10.124-neoforge.jar"
     },
     {
-      "page": "https://www.curseforge.com/minecraft/mc-mods/sodium/files/6382651",
-      "file": "sodium-neoforge-0.6.13+mc1.21.1.jar",
-      "name": "Sodium",
-      "sha1": "38af70fa4dc4b2aaac636e92fdba3bedd5a025e1"
-    },
-    {
       "page": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast/files/9165518",
       "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "name": "ImmediatelyFast",
@@ -143,7 +137,8 @@
       "page": "https://www.curseforge.com/minecraft/mc-mods/entityculling/files/9100286",
       "file": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
       "name": "Entity Culling Fabric/Forge",
-      "sha1": "f122f84f329793675b2625d51b77f990d7de3579"
+      "sha1": "f122f84f329793675b2625d51b77f990d7de3579",
+      "directUrl": "https://cdn.modrinth.com/data/NNAgCjsB/versions/eieYbWYb/entityculling-neoforge-1.11.3-mc1.21.1.jar"
     },
     {
       "page": "https://www.curseforge.com/minecraft/mc-mods/noisiumforked/files/7569595",
@@ -263,6 +258,195 @@
       "name": "Kotlin for Forge",
       "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
       "directUrl": "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar"
+    },
+    {
+      "name": "JourneyMap",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/8923668",
+      "file": "journeymap-neoforge-1.21.1-6.0.9.jar",
+      "sha1": "3a5c86e620a7d5aa53b6e42ca4a1577bbba1d332",
+      "directUrl": "https://edge.forgecdn.net/files/8923/668/journeymap-neoforge-1.21.1-6.0.9.jar"
+    },
+    {
+      "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+      "name": "Dynamic FPS",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamic-fps/files/7546938",
+      "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "directUrl": "https://edge.forgecdn.net/files/7546/938/dynamic-fps-3.11.4%2bminecraft-1.21.0-neoforge.jar"
+    },
+    {
+      "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+      "name": "AllTheLeaks",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks/files/9498307",
+      "file": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "directUrl": "https://edge.forgecdn.net/files/9498/307/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+    },
+    {
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+      "name": "Cloth Config API",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/5729127",
+      "file": "cloth-config-15.0.140-neoforge.jar",
+      "directUrl": "https://edge.forgecdn.net/files/5729/127/cloth-config-15.0.140-neoforge.jar"
+    },
+    {
+      "sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "name": "Bosses of Mass Destruction",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge/files/8448640",
+      "file": "BOMD-NeoForge-1.21-1.3.3.jar",
+      "directUrl": "https://edge.forgecdn.net/files/8448/640/BOMD-NeoForge-1.21-1.3.3.jar"
+    },
+    {
+      "sha1": "3f0d3eed4633d9ef3a713de4b39ee4e683aa9389",
+      "name": "CERBON's API",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cerbons-api/files/6483943",
+      "file": "CerbonsAPI-NeoForge-1.21-1.3.0.jar",
+      "directUrl": "https://edge.forgecdn.net/files/6483/943/CerbonsAPI-NeoForge-1.21-1.3.0.jar"
+    },
+    {
+      "sha1": "75a73fab57b6bdc667a0d645922c2c5d6b9b77df",
+      "name": "GeckoLib",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9748637",
+      "file": "geckolib-neoforge-1.21.1-4.9.4.jar",
+      "directUrl": "https://edge.forgecdn.net/files/9748/637/geckolib-neoforge-1.21.1-4.9.4.jar"
+    },
+    {
+      "sha1": "6ba98c399875ad135bd087fcc37fea9853e1f70c",
+      "name": "Create: Addictives",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create-addictives/files/8845518",
+      "file": "addictives-3.2.1.jar",
+      "directUrl": "https://edge.forgecdn.net/files/8845/518/addictives-3.2.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/paws-and-claws/files/9370056",
+      "file": "PawsClaws-Gaits-v011-neoforge1211.jar",
+      "name": "Paws & Claws: Rodent Companions",
+      "sha1": "ff591f9e5440f7188618a07352ab93e3a73b47be",
+      "directUrl": "https://edge.forgecdn.net/files/9370/56/PawsClaws-Gaits-v011-neoforge1211.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/animal-garden-vicuna/files/7792075",
+      "file": "animalgarden-vicuna-1.0.0-neoforge-1.21.1-21.1.220.jar",
+      "name": "Animal Garden - Vicuna",
+      "sha1": "07cb00ef6aea55b0078341c8412ab74a673cdc3d",
+      "directUrl": "https://cdn.modrinth.com/data/WpQiC9rN/versions/TvCutWXv/animalgarden-vicuna-1.0.0-neoforge-1.21.1-21.1.220.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/aquarius-libs/files/8368415",
+      "file": "aquariuslibs-1.2.0-neoforge-1.21.1-21.1.217.jar",
+      "name": "Aquarius Libs",
+      "sha1": "300b579495e253a48a1ce38a606b4a73386ad296",
+      "directUrl": "https://cdn.modrinth.com/data/KkHnyaL6/versions/sPrpmle3/aquariuslibs-1.2.0-neoforge-1.21.1-21.1.217.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/naturalist/files/9280587",
+      "file": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "name": "Naturalist",
+      "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+      "directUrl": "https://edge.forgecdn.net/files/9280/587/naturalist-2.0.7-neoforge-1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/critters-and-companions/files/8330041",
+      "file": "crittersandcompanions-neoforge-1.21.1-2.4.0.jar",
+      "name": "Critters and Companions",
+      "sha1": "6bc509f428042cb38efdaa51ce460d7a8d3bd291",
+      "directUrl": "https://edge.forgecdn.net/files/8330/41/crittersandcompanions-neoforge-1.21.1-2.4.0.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics/files/9711672",
+      "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "name": "Create Aeronautics",
+      "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+      "directUrl": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sable/files/9043865",
+      "file": "sable-neoforge-1.21.1-2.0.6.jar",
+      "name": "Sable",
+      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+      "directUrl": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/createaddition/files/8188476",
+      "file": "createaddition-1.6.0.jar",
+      "name": "Create Crafts & Additions",
+      "sha1": "87b539d41ed238e98b26c607c0c81a973323147e",
+      "directUrl": "https://edge.forgecdn.net/files/8188/476/createaddition-1.6.0.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/create-connected/files/8777573",
+      "file": "create_connected-1.3.3-mc1.21.1.jar",
+      "name": "Create: Connected",
+      "sha1": "72c3653116562dbab38dac123f8effc73c747cc9",
+      "directUrl": "https://edge.forgecdn.net/files/8777/573/create_connected-1.3.3-mc1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/copper-age-backport/files/9051953",
+      "file": "copperagebackport-neoforge-1.21.1-0.1.5.1-pre.jar",
+      "name": "Copper Age Backport",
+      "sha1": "eabd4b4eaefe39913dd5d9ce9a38bab470d9a8b8",
+      "directUrl": "https://edge.forgecdn.net/files/9051/953/copperagebackport-neoforge-1.21.1-0.1.5.1-pre.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sodium/files/8756580",
+      "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "name": "Sodium",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "directUrl": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+    },
+    {
+      "page": "https://www.curseforge.com/minecraft/mc-mods/irisshaders/files/8242804",
+      "file": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "name": "Iris Shaders",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "directUrl": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+    },
+    {
+      "file": "croptopia_1.21.1_NEO-FORGE-4.2.1.jar",
+      "name": "Croptopia",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/croptopia/files/6788725",
+      "directUrl": "https://edge.forgecdn.net/files/6788/725/croptopia_1.21.1_NEO-FORGE-4.2.1.jar",
+      "sha1": "0a4c4194bd5ec559c073531be87dded3e57a4f55"
+    },
+    {
+      "file": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "name": "EpheroLib",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/epherolib/files/5872111",
+      "directUrl": "https://edge.forgecdn.net/files/5872/111/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "sha1": "0ee19acd03b6f03b568b2682b7e662bfd8af73ef"
+    },
+    {
+      "file": "crabbersdelight-1.21.1-1.3.1.jar",
+      "name": "Crabber's Delight",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/crabbers-delight/files/8996449",
+      "directUrl": "https://edge.forgecdn.net/files/8996/449/crabbersdelight-1.21.1-1.3.1.jar",
+      "sha1": "28a459c17e69ce83e7b1f9dd3e22ee4ca62d1248"
+    },
+    {
+      "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "name": "Patchouli",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/patchouli/files/7730942",
+      "directUrl": "https://edge.forgecdn.net/files/7730/942/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140"
+    },
+    {
+      "file": "Jade-1.21.1-NeoForge-15.10.4.jar",
+      "name": "Jade",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jade/files/7428884",
+      "directUrl": "https://edge.forgecdn.net/files/7428/884/Jade-1.21.1-NeoForge-15.10.4.jar",
+      "sha1": "7d23a1dd515872bd6498b8edd06bb84e61f2c4e7"
+    },
+    {
+      "file": "sophisticatedbackpacks-1.21.1-3.26.9.2195.jar",
+      "name": "Sophisticated Backpacks",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/9083940",
+      "directUrl": "https://edge.forgecdn.net/files/9083/940/sophisticatedbackpacks-1.21.1-3.26.9.2195.jar",
+      "sha1": "a628a502c6faf34bf77139f93bb47c53bea63ffe"
+    },
+    {
+      "file": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "name": "Sophisticated Core",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9893448",
+      "directUrl": "https://edge.forgecdn.net/files/9893/448/sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "sha1": "6dafe753af446add8477b294f6ae47cfbb9a70d0"
     }
   ]
 }

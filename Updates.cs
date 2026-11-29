@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.IO.Compression;
 using System.Linq;
 using System.Net;
 using System.Security.Cryptography;
@@ -39,6 +40,33 @@ static partial class Launcher
             if (!verifier.VerifyData(payload, CryptoConfig.MapNameToOID("SHA256"), signature))
                 throw new IOException("La firma de la actualización no es válida.");
         }
+        string encoding = S(wrapper, "encoding");
+        if (encoding == "gzip")
+        {
+            try
+            {
+                using (var compressed = new MemoryStream(payload))
+                using (var gzip = new GZipStream(compressed, CompressionMode.Decompress))
+                using (var decoded = new MemoryStream())
+                {
+                    byte[] buffer = new byte[16384];
+                    int read;
+                    while ((read = gzip.Read(buffer, 0, buffer.Length)) > 0)
+                    {
+                        if (decoded.Length + read > 8 * 1024 * 1024)
+                            throw new IOException("El contenido de la actualización es demasiado grande.");
+                        decoded.Write(buffer, 0, read);
+                    }
+                    payload = decoded.ToArray();
+                }
+            }
+            catch (InvalidDataException ex)
+            {
+                throw new IOException("El contenido comprimido de la actualización no es válido.", ex);
+            }
+        }
+        else if (encoding != "")
+            throw new IOException("La codificación de la actualización no es válida.");
         var data = Parser.Deserialize<Json>(Utf8.GetString(payload));
         int revision;
         if (data == null || S(data, "protocol") != "1" || S(data, "minecraft") != GameVersion ||
@@ -95,7 +123,23 @@ static partial class Launcher
                     throw new IOException("El menú de acceso de la actualización no es válido.");
             }
             data["files"] = Objects(data, "files").Concat(new[] { new Json {
-                { "file", name }, { "name", "Menú de acceso" }, { "sha1", S(file, "sha1") }, { "authMenuBytes", bytes }
+                { "file", name }, { "name", "Menú de acceso" }, { "sha1", S(file, "sha1") }, { "embeddedBytes", bytes }
+            } }).ToArray();
+        }
+        if (data.ContainsKey("bundledMod"))
+        {
+            var file = Map(data, "bundledMod");
+            string name = S(file, "file");
+            var bytes = Convert.FromBase64String(S(file, "content"));
+            using (var sha = SHA1.Create())
+            {
+                string digest = BitConverter.ToString(sha.ComputeHash(bytes)).Replace("-", "").ToLowerInvariant();
+                if (!Regex.IsMatch(name, @"\A[a-zA-Z0-9][a-zA-Z0-9._+-]*\.jar\z") ||
+                    !names.Add(name) || bytes.Length == 0 || bytes.Length > 2 * 1024 * 1024 || digest != S(file, "sha1"))
+                    throw new IOException("El mod incluido en el catálogo no es válido.");
+            }
+            data["files"] = Objects(data, "files").Concat(new[] { new Json {
+                { "file", name }, { "name", S(file, "name") }, { "sha1", S(file, "sha1") }, { "embeddedBytes", bytes }
             } }).ToArray();
         }
         if (!names.Any(name => name.EndsWith(".jar", StringComparison.Ordinal)) || Map(data, "config").Count == 0)

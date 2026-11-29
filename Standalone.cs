@@ -190,7 +190,7 @@ static partial class Launcher
             string digest = S(file, "sha1");
             if (ValidFile(destination, digest, true)) continue;
             object embedded;
-            if (file.TryGetValue("authMenuBytes", out embedded) && embedded is byte[])
+            if (file.TryGetValue("embeddedBytes", out embedded) && embedded is byte[])
             {
                 WriteUpdateFile(destination, (byte[])embedded);
                 continue;
@@ -555,4 +555,3 @@ sealed class StandaloneWindow : Form
         }
     }
 }
-
