@@ -307,7 +307,7 @@
       "projectID": 306770
     },
     {
-      "fileID": 7428884,
+      "fileID": 7545219,
       "required": true,
       "projectID": 324717
     },
@@ -323,7 +323,7 @@
     }
   ],
   "author": "Didan",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "name": "Create Industrial - Misiones y exploracion",
   "minecraft": {
     "modLoaders": [
